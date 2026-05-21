@@ -21,7 +21,7 @@ git init
 git add .
 
 # 3. Commit the staged files with a descriptive message
-git commit -m "Initial commit - uploading project files"
+git commit -am "Initial commit - uploading project files"
 
 # 4. Rename your default branch to 'main'
 git branch -M main
