@@ -31,7 +31,7 @@ git branch -M main
 git remote add origin https://github.com
 
 # 6. Push your local code up to your remote GitHub repository
-git push -u origin main
+git push  origin main
 ```
 
 > **Note:** If prompted during the final push, follow the screen instructions to authenticate via your web browser or enter a personal access token.
